@@ -1,0 +1,8 @@
+Mean: 2.8125
+Median: 2.75
+Population Variance: 1.55859375
+Sample Variance: 1.78125
+Standard Deviation: 1.248436522214886
+Dot Product: 1606.0
+Covariance: 21.303571428571427
+Correlation: 0.9949972141058697

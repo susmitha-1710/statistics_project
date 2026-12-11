@@ -1,0 +1,12 @@
+Metric,Value
+Mean,2.4375
+Median,2.25
+Population Variance,2.02734375
+Sample Variance,2.3169642857142856
+Population Standard Deviation,1.4238482187368147
+Sample Standard Deviation,1.5221577729375775
+Dot Product,1404.5
+Covariance,27.232142857142854
+Correlation,0.9971084247933691
+Gradient Descent Loss 0.01,0.005780421405662226
+Gradient Descent Loss 0.1,0.005774789206086182
