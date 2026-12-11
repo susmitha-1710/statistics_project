@@ -1,0 +1,33 @@
+Mean: 2.4375
+Median: 2.25
+Population Variance: 2.02734375
+Sample Variance: 2.3169642857142856
+Population Standard Deviation: 1.4238482187368147
+Sample Standard Deviation: 1.5221577729375775
+Dot Product: 1404.5
+Small Vector Dot Product: 32
+Covariance: 27.232142857142854
+Correlation: 0.9971084247933691
+
+Gradient Descent Results
+Learning Rate 0.01
+Final Loss: 0.005780421405662226
+
+Learning Rate 0.1
+Final Loss: 0.005774789206086182
+
+Outlier Analysis
+Original Mean: 2.4375
+Outlier Mean: 4.9375
+Original Median: 2.25
+Outlier Median: 2.25
+Original Variance: 2.02734375
+Outlier Variance: 58.58984375
+
+Constant Vector Test
+Mean: 5.0
+Variance: 0.0
+Standard Deviation: 0.0
+Correlation is undefined because standard deviation is zero.
+
+Results saved successfully!
